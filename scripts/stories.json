@@ -1,0 +1,56 @@
+{
+  "SecondPlayer": {
+    "voice": "am_michael", "speed": 1.06, "gap": 0.28,
+    "lines": [
+      {"id": "hook",   "text": "Never join a Roblox server with two players... if both of them are you."},
+      {"id": "join",   "text": "It was 3|three A.M. The player list said two. Me... and me."},
+      {"id": "far",    "text": "Same name. Same avatar. Just standing at the end of the map."},
+      {"id": "wave",   "text": "I waved. It waved back."},
+      {"id": "jump",   "text": "I jumped. It jumped too. One second late."},
+      {"id": "stop",   "text": "I figured it was lag. So I stopped moving."},
+      {"id": "didnt",  "text": "It didn't.", "speed": 0.9, "after": 0.5},
+      {"id": "walk",   "text": "It started walking toward me."},
+      {"id": "leave",  "text": "I hit leave game. Nothing happened."},
+      {"id": "chat",   "text": "Then one message popped up in the chat."},
+      {"id": "turn",   "text": "My turn to play.", "voice": "am_onyx", "speed": 0.78, "after": 0.45},
+      {"id": "black",  "text": "My screen went black. And my character logged off... without me."},
+      {"id": "end",    "text": "Now I'm the one standing at the end of the map. And you just joined.", "after": 0.5}
+    ]
+  },
+  "NoobWhoWaved": {
+    "voice": "am_puck", "speed": 1.08, "gap": 0.26,
+    "lines": [
+      {"id": "hook",   "text": "Everyone bullied this noob, until they found out who he really was."},
+      {"id": "spawn",  "text": "Every single day, he stood at spawn, waving at new players."},
+      {"id": "laugh",  "text": "And every single day, they laughed at him."},
+      {"id": "bully",  "text": "Get a real avatar!", "voice": "am_echo", "speed": 1.1},
+      {"id": "new",    "text": "But I was new. I had zero coins, and zero friends."},
+      {"id": "gift",   "text": "So he handed me his only sword, and said,"},
+      {"id": "quote",  "text": "Everyone starts somewhere.", "voice": "am_liam", "speed": 0.95, "after": 0.4},
+      {"id": "days",   "text": "We played together every day. Then one morning, he was gone."},
+      {"id": "badge",  "text": "A badge popped up. First Friend. Only one player had ever earned it."},
+      {"id": "me",     "text": "Me.", "speed": 0.85, "after": 0.5},
+      {"id": "owner",  "text": "So I checked who made the badge. The noob was the owner of the entire game."},
+      {"id": "built",  "text": "He built a whole world, just to find one kind person."},
+      {"id": "end",    "text": "So now, I stand at spawn. And I wave.", "after": 0.6}
+    ]
+  },
+  "ImpossibleObby": {
+    "voice": "am_fenrir", "speed": 1.1, "gap": 0.22,
+    "lines": [
+      {"id": "hook",   "text": "This obby has 100|one-hundred stages, and nobody has ever beaten it."},
+      {"id": "pro",    "text": "The pro went first. Golden wings. Zero mercy."},
+      {"id": "push",   "text": "He even pushed a noob straight into the lava."},
+      {"id": "slow1",  "text": "Too slow!", "voice": "am_echo", "speed": 1.05, "after": 0.35},
+      {"id": "help",   "text": "But the noob kept coming back. And he helped every single player who fell."},
+      {"id": "climb",  "text": "Stage 98.|ninety-eight 99.|ninety-nine 100!|one-hundred The pro made it."},
+      {"id": "locked", "text": "But the final door was locked. The sign said, two players required."},
+      {"id": "alone",  "text": "He looked back. Nobody was there. He had pushed everyone off."},
+      {"id": "later",  "text": "Three hours later, the noob showed up. With the whole server behind him."},
+      {"id": "please", "text": "Please. Let me in with you!", "voice": "am_echo", "speed": 1.0},
+      {"id": "smile",  "text": "The noob just smiled, and said,", "after": 0.35},
+      {"id": "slow2",  "text": "Too slow.", "voice": "am_liam", "speed": 0.85, "after": 0.7},
+      {"id": "end",    "text": "Would you have let the pro in?", "after": 0.6}
+    ]
+  }
+}
