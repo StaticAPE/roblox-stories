@@ -52,5 +52,23 @@
       {"id": "slow2",  "text": "Too slow.", "voice": "am_liam", "speed": 0.85, "after": 0.7},
       {"id": "end",    "text": "Would you have let the pro in?", "after": 0.6}
     ]
+  },
+  "LighthouseRule": {
+    "voice": "am_michael", "speed": 1.14, "gap": 0.24,
+    "lines": [
+      {"id": "hook",   "text": "Never turn off the lighthouse in this Roblox game."},
+      {"id": "island", "text": "No quests. No players. Just one light that never stopped spinning."},
+      {"id": "boat",   "text": "So I sailed out there, past a row of tiny red lights. Fishing boats, I figured."},
+      {"id": "door",   "text": "The door had one rule. Keep it on."},
+      {"id": "switch", "text": "Upstairs, I found a big red switch. And a list of names."},
+      {"id": "names",  "text": "Forty players had taken turns guarding the light."},
+      {"id": "lamp",   "text": "But come on. It's just a lamp.", "after": 0.3},
+      {"id": "click",  "text": "Click.", "speed": 0.9, "after": 0.55},
+      {"id": "dark",   "text": "The whole ocean went dark. And the fishing boats... blinked."},
+      {"id": "eyes",   "text": "They weren't boats. They were eyes.", "speed": 0.98, "after": 0.45},
+      {"id": "twist",  "text": "The light wasn't guiding ships in. It was keeping something out."},
+      {"id": "back",   "text": "I slammed it back on. And a new name appeared on the list. Mine."},
+      {"id": "end",    "text": "I can only leave when someone takes my place. So... are you coming?", "after": 0.6}
+    ]
   }
 }
