@@ -70,5 +70,23 @@
       {"id": "back",   "text": "I slammed it back on. And a new name appeared on the list. Mine."},
       {"id": "end",    "text": "I can only leave when someone takes my place. So... are you coming?", "after": 0.6}
     ]
+  },
+  "StolenCastle": {
+    "voice": "am_puck", "speed": 1.06, "gap": 0.26,
+    "lines": [
+      {"id": "hook",   "text": "My best friend stole my castle, and won first place with it."},
+      {"id": "build",  "text": "It was a build battle. I spent five hours placing every single brick."},
+      {"id": "box",    "text": "He spent five hours... on a box."},
+      {"id": "copy",   "text": "Then he asked for a copy of mine. Just to look at it."},
+      {"id": "swap",   "text": "One minute before judging, he put his name on it."},
+      {"id": "score",  "text": "Ten! Ten! Ten! The judge loved it."},
+      {"id": "point",  "text": "Then she noticed a tiny red button.", "after": 0.3},
+      {"id": "ask",    "text": "What does this do?", "voice": "af_heart", "speed": 1.0},
+      {"id": "press",  "text": "He had no idea. So he pressed it.", "after": 0.4},
+      {"id": "shake",  "text": "The walls shook. The towers unfolded."},
+      {"id": "chicken","text": "And his castle stood up, as a giant chicken."},
+      {"id": "sign",   "text": "With my name on its belly.", "after": 0.8},
+      {"id": "end",    "text": "Now he wants to be on my team. Would you forgive him?", "after": 0.6}
+    ]
   }
 }

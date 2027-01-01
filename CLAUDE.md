@@ -37,3 +37,4 @@ Original animated Roblox-style story Shorts (1080×1920, 30 fps) made with Remot
 - NoobWhoWaved: emotional. The bullied noob at spawn turns out to own the game.
 - ImpossibleObby: comedy. A pro pushes everyone off, then the last door needs two players.
 - LighthouseRule: mystery. A lighthouse that must stay on; the "fishing boats" are eyes, and the light keeps them out.
+- StolenCastle: betrayal/comedy. A friend puts his name on my castle, then its button turns it into a giant chicken with my name on it.

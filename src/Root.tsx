@@ -4,10 +4,12 @@ import { ImpossibleObby } from "./stories/ImpossibleObby";
 import { LighthouseRule } from "./stories/LighthouseRule";
 import { NoobWhoWaved } from "./stories/NoobWhoWaved";
 import { SecondPlayer } from "./stories/SecondPlayer";
+import { StolenCastle } from "./stories/StolenCastle";
 import impossibleObby from "./timing/ImpossibleObby.json";
 import lighthouseRule from "./timing/LighthouseRule.json";
 import noobWhoWaved from "./timing/NoobWhoWaved.json";
 import secondPlayer from "./timing/SecondPlayer.json";
+import stolenCastle from "./timing/StolenCastle.json";
 
 export const RemotionRoot: React.FC = () => (
   <Folder name="Roblox-Stories">
@@ -39,6 +41,14 @@ export const RemotionRoot: React.FC = () => (
       id="LighthouseRule"
       component={LighthouseRule}
       durationInFrames={Math.round(lighthouseRule.duration * 30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="StolenCastle"
+      component={StolenCastle}
+      durationInFrames={Math.round(stolenCastle.duration * 30)}
       fps={30}
       width={1080}
       height={1920}
