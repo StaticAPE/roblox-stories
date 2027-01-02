@@ -38,3 +38,4 @@ Original animated Roblox-style story Shorts (1080×1920, 30 fps) made with Remot
 - ImpossibleObby: comedy. A pro pushes everyone off, then the last door needs two players.
 - LighthouseRule: mystery. A lighthouse that must stay on; the "fishing boats" are eyes, and the light keeps them out.
 - StolenCastle: betrayal/comedy. A friend puts his name on my castle, then its button turns it into a giant chicken with my name on it.
+- MoonRobot: friendship. A shop robot on the Moon says one line; I stay with him as the game closes, and a year later he knows my name.

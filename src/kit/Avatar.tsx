@@ -35,6 +35,8 @@ export type AvatarProps = {
   readonly tag?: string;
   readonly tagColor?: string;
   readonly sword?: boolean;
+  /** Legs straight out; put the seat top at 1.3 above `at`. */
+  readonly sit?: boolean;
   readonly time?: number;
 };
 
@@ -113,6 +115,7 @@ export const Avatar: React.FC<AvatarProps> = ({
   tag,
   tagColor = "#ffffff",
   sword,
+  sit,
   time = 0,
 }) => {
   const swing = walk === undefined ? 0 : Math.sin(walk * 11) * 0.75;
@@ -126,8 +129,16 @@ export const Avatar: React.FC<AvatarProps> = ({
   return (
     <group position={at} rotation={[0, turn, 0]}>
       <group position={[0, 2 + bob, 0]} rotation={spin}>
-        <Limb at={[-0.5, -0.2, 0]} rot={[swing, 0, 0]} color={look.pants} />
-        <Limb at={[0.5, -0.2, 0]} rot={[-swing, 0, 0]} color={look.pants} />
+        <Limb
+          at={[-0.5, -0.2, 0]}
+          rot={[sit ? -1.5 : swing, 0, 0]}
+          color={look.pants}
+        />
+        <Limb
+          at={[0.5, -0.2, 0]}
+          rot={[sit ? -1.5 : -swing, 0, 0]}
+          color={look.pants}
+        />
         <group rotation={[lean, 0, 0]}>
           <mesh geometry={torso} position={[0, 1, 0]} castShadow receiveShadow>
             <meshStandardMaterial color={look.shirt} roughness={0.55} />

@@ -88,5 +88,23 @@
       {"id": "sign",   "text": "With my name on its belly.", "after": 0.8},
       {"id": "end",    "text": "Now he wants to be on my team. Would you forgive him?", "after": 0.6}
     ]
+  },
+  "MoonRobot": {
+    "voice": "am_michael", "speed": 1.1, "gap": 0.25,
+    "lines": [
+      {"id": "hook",   "text": "This robot told me the same thing every day. Until the last day."},
+      {"id": "shop",   "text": "He ran a tiny fuel shop on the Moon. Nobody ever stopped to talk."},
+      {"id": "line",   "text": "Nice day to fly!", "voice": "bm_george", "speed": 1.0},
+      {"id": "back",   "text": "That was his only line. But every single day, I said it back."},
+      {"id": "warn",   "text": "Then a message filled the sky. This game closes in five minutes."},
+      {"id": "stay",   "text": "Every rocket took off. I sat down next to him instead."},
+      {"id": "new",    "text": "And for the first time ever, he said something new.", "after": 0.35},
+      {"id": "thanks", "text": "You stayed.", "voice": "bm_george", "speed": 0.9, "after": 0.45},
+      {"id": "dark",   "text": "Then the Moon went dark.", "speed": 1.0, "after": 0.5},
+      {"id": "year",   "text": "One year later, a brand new game opened. I had never played it."},
+      {"id": "gate",   "text": "But there was a robot at the gate. And he already knew my name.", "after": 0.35},
+      {"id": "pip",    "text": "Nice day to fly, Pip.", "voice": "bm_george", "speed": 0.95, "after": 0.45},
+      {"id": "end",    "text": "Who was your first friend in a game?", "after": 0.6}
+    ]
   }
 }
